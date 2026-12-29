@@ -2,7 +2,7 @@
 
 Age of History II Definitive Edition · Steam · Windows
 
-**[Скачать StrategicAI.exe / Download](https://github.com/Artemiy-Zarubin/AoH2DE-Strategic-AI/releases/latest/download/StrategicAI.exe)** · [English](#english)
+**[Скачать StrategicAI.exe / Download](https://github.com/Artemiy-Zarubin/AoH2DE-Strategic-AI/releases/latest/download/StrategicAI.exe)** · [v1.4.1](https://github.com/Artemiy-Zarubin/AoH2DE-Strategic-AI/releases/tag/v1.4.1) · [English](#english)
 
 Закройте игру, оставьте Steam открытым и запустите скачанный файл. Карты и моды выбирайте в игре. Ничего копировать в папку Steam не нужно.
 
